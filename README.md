@@ -1,4 +1,6 @@
-# Cloud.gov Public Website
+# Test site for Cloud.gov Pages Accessibility Scan Reports
+
+> This repo exists to help our TTS Accessibility Lead test features and usability of Cloud.gov Pages' accessibility features.
 
 This repo uses Astro to build a static site, ready to be hosted on [Cloud.gov Pages](https://cloud.gov/pages/).
 
